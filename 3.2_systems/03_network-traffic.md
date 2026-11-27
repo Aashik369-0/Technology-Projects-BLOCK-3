@@ -8,7 +8,7 @@ Run:
 
 ### Screenshot
 
-(Add screenshot)
+<img width="1920" height="1200" alt="20261127_151357_grim" src="https://github.com/user-attachments/assets/3ababf0f-1220-4928-b3cd-3ca4b9dcbfe8" />
 
 ------------------------------------------------------------------------
 
@@ -22,7 +22,7 @@ Let the capture run for about 20 seconds.
 
 ### Screenshot
 
-(Add screenshot)
+
 
 ### Questions
 
